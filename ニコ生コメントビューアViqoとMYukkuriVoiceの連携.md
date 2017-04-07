@@ -1,9 +1,9 @@
 # 概要
-ニコ生コメントビューアViqo(https://github.com/diginatu/Viqo)で取得したコメントを
+ニコ生コメントビューアViqoで取得したコメントを
 MYukkuriVoiceで読み上げる際の設定方法について
 
 # アプリ説明
-## Viquo
+## Viqo
 * https://github.com/diginatu/Viqo
 * クロスプラットフォームで動作する（もちろんMac環境でも動作する）ニコニコ生放送コメントビューアです。
 
@@ -28,5 +28,27 @@ MYukkuriVoiceの画面にアンテナボタンが表示されるので、有効�
 声の種類や、音量、早さはここで調整できます。
 <img src="images/myv_wiki_viqo_myv_voice_set_mark.png" width="400">
 
+# Viqo側の設定
+Viqo側でコメントなどが入力された際に、MYukkuriVoiceの処理を呼び出すように設定します。
+<img src="images/myv_wiki_viqo_viqo_command.png" width="400">
+
+それぞれ次のように設定すれば良いかと思います。
+
+```
+放送開始時
+curl -X POST -d "%newWakuName%が開始されました" http://localhost:8082/api/message
+
+コメント受信時
+curl -X POST -d "コメント：%comment%" http://localhost:8082/api/message
+
+終了前
+curl -X POST -d "この放送は%lastTime%分で終了します" http://localhost:8082/api/message
+
+次枠移動時
+curl -X POST -d "次枠：%wakuURL%" http://localhost:8082/api/message
+```
+
+Viqoの設定を行ったら忘れずに設定を保存しておきましょう。
+<img src="images/myv_wiki_viqo_viqo_save_conf.png" width="400">
 
 
