@@ -12,21 +12,21 @@ MYukkuriVoiceで読み上げる際の設定方法について
 * コメントを音声再生するアプリ。Mac環境で動作する。
 
 # MYukkuriVoice側の設定
-* MYukkuriVoiceのメニューから環境設定を開き、
-![](images/myv_wiki_viqo_myv_menu.png)
+MYukkuriVoiceのメニューから環境設定を開き、
+<img src="images/myv_wiki_viqo_myv_menu.png" width="400">
 
-* APIサーバー機能を有効にします。
-* 設定更新後はMYukkuriVoiceを再起動します。
-![](images/myv_wiki_viqo_myv_sysconf_mark.png)
+APIサーバー機能を有効にします。
+設定更新後はMYukkuriVoiceの再起動が必要です。
+<img src="images/myv_wiki_viqo_myv_sysconf_mark.png" width="400">
 
-* MYukkuriVoiceの画面にアンテナボタンが表示されるので、有効にしてください
-* アプリの開始時はアンテナは有効にはなりません。
-![](images/myv_wiki_viqo_myv_api_off_mark.png)
-![](images/myv_wiki_viqo_myv_api_on_mark.png)
+MYukkuriVoiceの画面にアンテナボタンが表示されるので、有効にしてください
+アプリの開始時はアンテナは有効にはならないので、アプリを起動するたびにボタンを押す必要があります。
+<img src="images/myv_wiki_viqo_myv_api_off_mark.png" width="400">
+<img src="images/myv_wiki_viqo_myv_api_on_mark.png" width="400">
 
-* 音声の再生は、一番下の設定が利用されます。
-* 声の種類や、音量、早さはここで調整できます。
-![](images/myv_wiki_viqo_myv_voice_set_mark.png)
+音声の再生は、一番下の設定が利用されます。
+声の種類や、音量、早さはここで調整できます。
+<img src="images/myv_wiki_viqo_myv_voice_set_mark.png" width="400">
 
 
 
