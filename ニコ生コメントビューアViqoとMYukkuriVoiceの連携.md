@@ -51,4 +51,7 @@ curl -X POST -d "次枠：%wakuURL%" http://localhost:8082/api/message
 Viqoの設定を行ったら忘れずに設定を保存しておきましょう。
 <img src="images/myv_wiki_viqo_viqo_save_conf.png" width="400">
 
-
+# 準備完了
+これでViqoで読み込まれたコメントがMYukkuriVoiceで読み上げられるはずです。
+動作しない場合には、8082ポートが使用されていたり、利用できない可能性などが考えられます。
+MYukkuriVoiceの開発者モードを有効にして「Toggle Developer Tools」メニューを選択すると、問題の原因を特定できるかもしれません。
