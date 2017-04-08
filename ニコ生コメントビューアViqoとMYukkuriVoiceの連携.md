@@ -32,13 +32,14 @@ Viqo側でコメントなどが入力された際に、MYukkuriVoiceの処理を
 <img src="images/myv_wiki_viqo_viqo_command.png" width="400">
 
 それぞれ次のように設定すれば良いかと思います。
+<font color="red" size="-1">(筆者注：コメント以外、正しく動くかの確認必要)</font>
 
 ```
 放送開始時
 curl -X POST -d "%newWakuName%が開始されました" http://localhost:8082/api/message
 
 コメント受信時
-curl -X POST -d "コメント：%comment%" http://localhost:8082/api/message
+curl -X POST -d "%comment% %userName%" http://localhost:8082/api/message
 
 終了前
 curl -X POST -d "この放送は%lastTime%分で終了します" http://localhost:8082/api/message
