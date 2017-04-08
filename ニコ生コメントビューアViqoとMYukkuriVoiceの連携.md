@@ -36,7 +36,7 @@ _(筆者注：コメント以外、正しく動くかの確認必要)_
 
 ```
 放送開始時
-curl -X POST -d "%newWakuName%が開始されました" http://localhost:8082/api/message
+curl -X POST -d "%newTitle%が開始されました" http://localhost:8082/api/message
 
 コメント受信時
 curl -X POST -d "%comment% %userName%" http://localhost:8082/api/message
