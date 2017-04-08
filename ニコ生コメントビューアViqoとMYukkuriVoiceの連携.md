@@ -31,8 +31,8 @@ MYukkuriVoiceの画面にアンテナボタンが表示されるので、有効�
 Viqo側でコメントなどが入力された際に、MYukkuriVoiceの処理を呼び出すように設定します。
 <img src="images/myv_wiki_viqo_viqo_command.png" width="400">
 
-それぞれ次のように設定すれば良いかと思います。
-<font color="red" size="-1">(筆者注：コメント以外、正しく動くかの確認必要)</font>
+それぞれ次のように設定すれば良いかと思います。  
+_(筆者注：コメント以外、正しく動くかの確認必要)_
 
 ```
 放送開始時
