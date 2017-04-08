@@ -19,8 +19,7 @@ APIサーバー機能を有効にします。
 設定更新後はMYukkuriVoiceの再起動が必要です。
 <img src="images/myv_wiki_viqo_myv_sysconf_mark.png" width="400">
 
-MYukkuriVoiceの画面にアンテナボタンが表示されるので、有効にしてください  
-アプリの開始時はアンテナは有効にはならないので、アプリを起動するたびにボタンを押す必要があります。  
+MYukkuriVoiceの画面にアンテナボタンが表示されるので、有効にしてください   
 <img src="images/myv_wiki_viqo_myv_api_off_mark.png" width="400">
 <img src="images/myv_wiki_viqo_myv_api_on_mark.png" width="400">
 
