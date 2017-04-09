@@ -35,9 +35,6 @@ Viqo側でコメントなどが入力された際に、MYukkuriVoiceの処理を
 _(筆者注：放送開始時のメッセージは、他人の放送開始を拾うので設定しない方が良い)_
 
 ```
-放送開始時
-curl -X POST -d "%newTitle%が開始されました" http://localhost:8082/api/message
-
 コメント受信時
 curl -X POST -d "%comment% %userName%" http://localhost:8082/api/message
 
