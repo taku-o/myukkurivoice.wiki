@@ -23,7 +23,6 @@ MYukkuriVoiceの画面にアンテナボタンが表示されるので、有効�
 <img src="images/myv_wiki_viqo_myv_api_off_mark.png" width="400">
 <img src="images/myv_wiki_viqo_myv_api_on_mark.png" width="400">
 
-音声の再生は、一番下の設定が利用されます。  
 声の種類や、音量、早さはここで調整できます。
 <img src="images/myv_wiki_viqo_myv_voice_set_mark.png" width="400">
 
