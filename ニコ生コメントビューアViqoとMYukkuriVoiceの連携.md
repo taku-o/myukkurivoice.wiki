@@ -39,7 +39,7 @@ _(筆者注：放送開始時のメッセージは、他人の放送開始を拾
 curl -X POST -d "%comment% %userName%" http://localhost:8082/api/message
 
 終了前
-curl -X POST -d "この放送は%lastTime%分で終了します" http://localhost:8082/api/message
+curl -X POST -d "この放送はあと%lastTime%分で終了します" http://localhost:8082/api/message
 
 次枠移動時
 curl -X POST -d "次枠：%wakuURL%" http://localhost:8082/api/message
